@@ -92,6 +92,8 @@ dotnet test LibraryManager.sln
 
 Распакуйте ZIP на Windows 10/11 x64 и запустите `LibraryManager.App.exe`. Устанавливать .NET, PostgreSQL или Docker не требуется. Приложение создаст локальную базу и демонстрационные записи при первом запуске.
 
+Локальный EXE этой сборки лежит в `artifacts/TeacherPackage/LibraryManager.App.exe`. В скачанном ZIP он находится в корне архива после распаковки.
+
 ## Структура проекта
 
 - `src/LibraryManager.App` — WPF-интерфейс и запуск приложения.
