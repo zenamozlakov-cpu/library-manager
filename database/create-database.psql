@@ -1,0 +1,16 @@
+-- Run as the PostgreSQL administrator against an empty database.
+-- Creating role passwords via psql variables avoids interpolating secrets into shell SQL text.
+\set ON_ERROR_STOP on
+
+-- Start with a separate schema owner that owns the EF-created schema, and a non-owner app role.
+CREATE ROLE library_admin LOGIN PASSWORD :'admin_password';
+CREATE ROLE library_app LOGIN PASSWORD :'app_password';
+CREATE DATABASE library_manager OWNER library_admin;
+
+\connect library_manager
+GRANT CONNECT ON DATABASE library_manager TO library_app;
+GRANT USAGE ON SCHEMA public TO library_app;
+ALTER DEFAULT PRIVILEGES FOR ROLE library_admin IN SCHEMA public
+    GRANT SELECT, INSERT, UPDATE, DELETE ON TABLES TO library_app;
+ALTER DEFAULT PRIVILEGES FOR ROLE library_admin IN SCHEMA public
+    GRANT USAGE, SELECT ON SEQUENCES TO library_app;
