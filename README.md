@@ -23,8 +23,8 @@
 
 | Скриншот | Описание |
 |---|---|
-| ![Главное окно библиотеки](docs/Screenshots/01-main-window.png) | Главное окно, показатели фонда и поиск демонстрационной книги по ISBN. |
-| ![Список должников](docs/Screenshots/02-overdue.png) | Вкладка контроля просроченных выдач. |
+| ![Главное окно библиотеки](docs/screenshots/01-main-window.png) | Главное окно, показатели фонда и поиск демонстрационной книги по ISBN. |
+| ![Список должников](docs/screenshots/02-overdue.png) | Вкладка контроля просроченных выдач. |
 
 ## О проекте
 
@@ -64,7 +64,7 @@ dotnet run --project src/LibraryManager.App/LibraryManager.App.csproj
 
 ## Подключение PostgreSQL
 
-Подробная инструкция по установке PostgreSQL, ролям, созданию базы и миграциям находится в [DATABASE.md](DATABASE.md).
+Подробная инструкция по установке PostgreSQL, ролям, созданию базы и миграциям находится в [инструкции по PostgreSQL](docs/guides/database-setup.md).
 
 Для запуска через Docker Compose скопируй `.env.example` в `.env.local`, замени оба шаблонных пароля разными надёжными значениями и выполни сценарий:
 
@@ -88,7 +88,7 @@ dotnet test LibraryManager.sln
 
 ## Сборка для преподавателя
 
-[Скачать автономную сборку](https://github.com/zenamozlakov-cpu/library-manager/releases/latest/download/LibraryManager-Teacher.zip) · [Инструкция по запуску](TEACHER-README.md)
+[Скачать автономную сборку](https://github.com/zenamozlakov-cpu/library-manager/releases/latest/download/LibraryManager-Teacher.zip) · [Инструкция по запуску](docs/guides/teacher-run.md)
 
 Распакуйте ZIP на Windows 10/11 x64 и запустите `LibraryManager.App.exe`. Устанавливать .NET, PostgreSQL или Docker не требуется. Приложение создаст локальную базу и демонстрационные записи при первом запуске.
 
@@ -101,5 +101,5 @@ dotnet test LibraryManager.sln
 - `tests/LibraryManager.Tests` — модульные тесты.
 - `database` — схема, миграционные и демонстрационные SQL-скрипты.
 - `scripts` — PowerShell-сценарий запуска.
-- `docs/Screenshots` — изображения интерфейса для этого README.
-- `TEACHER-README.md` — краткая инструкция к автономной сборке для преподавателя.
+- `docs/guides` — инструкции по PostgreSQL и запуску для преподавателя.
+- `docs/screenshots` — изображения интерфейса для этого README.

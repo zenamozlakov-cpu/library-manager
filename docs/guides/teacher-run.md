@@ -16,4 +16,4 @@
 
 ## Состав архива
 
-В ZIP находятся `LibraryManager.App.exe` и текстовый файл `README-ЗАПУСК.txt`. Исходный проект и инструкция по запуску PostgreSQL доступны в [основном репозитории](README.md) и [DATABASE.md](DATABASE.md).
+В ZIP находятся `LibraryManager.App.exe` и текстовый файл `README-ЗАПУСК.txt`. Исходный проект и инструкция по запуску PostgreSQL доступны в [основном README](../../README.md) и [инструкции по PostgreSQL](database-setup.md).
